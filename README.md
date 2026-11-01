@@ -1,3 +1,4 @@
+![demo.gif](assets/demo.gif)
 # Web Photo Editor
 
 Браузерный фоторедактор на чистом JavaScript и Canvas API.
