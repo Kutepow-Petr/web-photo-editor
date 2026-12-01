@@ -1,4 +1,4 @@
- import { Canvas } from "./modules/Canvas.js";
+import { Canvas } from "./modules/Canvas.js";
 import { ImageProcessor } from "./modules/ImageProcessor.js";
 import { Panel } from "./modules/Panel.js";
 
